@@ -41,7 +41,7 @@ public sealed class DirectoryInfoExtensionsTests : IDisposable
     {
         // Arrange
         var dirName = "TestDir";
-        var lowerCaseDir = Path.Combine(_tempDirectory, dirName.ToLower());
+        var lowerCaseDir = Path.Combine(_tempDirectory, dirName.ToLowerInvariant());
         Directory.CreateDirectory(lowerCaseDir);
         var dir = new DirectoryInfo(lowerCaseDir);
 
@@ -49,7 +49,7 @@ public sealed class DirectoryInfoExtensionsTests : IDisposable
         var result = dir.GetProperDirectoryCapitalization();
 
         // Assert
-        result.Should().EndWith(dirName.ToLower());
+        result.Should().EndWith(dirName.ToLowerInvariant());
     }
 
     [Fact]

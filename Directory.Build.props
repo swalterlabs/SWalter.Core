@@ -16,6 +16,7 @@
 		<LangVersion>preview</LangVersion>
 		<PackageId>$(MSBuildProjectName)</PackageId>
 		<PackageIcon>icon.png</PackageIcon>
+		<PackageIconUrl><![CDATA[https://avatars.githubusercontent.com/u/323152839?s=180&v=4]]></PackageIconUrl>
 		<PackageProjectUrl>https://github.com/swalterlabs/SWalter.Core</PackageProjectUrl>
 		<PackageTags>Core</PackageTags>
 		<PublishRepositoryUrl>true</PublishRepositoryUrl>

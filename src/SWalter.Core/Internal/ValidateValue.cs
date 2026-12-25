@@ -18,7 +18,7 @@ public class ValidateValue(
         ArgumentNullException.ThrowIfNull(key);
         ArgumentNullException.ThrowIfNull(s);
         Console.WriteLine($"{key}: {s}");
-        var response = _readKeyFromConsole.ValueFor("Correct [y] / [n]").ToLower();
+        var response = _readKeyFromConsole.ValueFor("Correct [y] / [n]").ToLowerInvariant();
 
         if (response.Contains('y'))
         {

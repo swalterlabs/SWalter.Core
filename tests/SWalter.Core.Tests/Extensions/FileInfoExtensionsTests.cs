@@ -25,7 +25,7 @@ public sealed class FileInfoExtensionsTests : IDisposable
     {
         // Arrange
         var fileName = "TestFile.txt";
-        var lowerCaseFile = Path.Combine(_tempDirectory, fileName.ToLower());
+        var lowerCaseFile = Path.Combine(_tempDirectory, fileName.ToLowerInvariant());
         File.WriteAllText(lowerCaseFile, "test");
         var file = new FileInfo(lowerCaseFile);
 
@@ -33,7 +33,7 @@ public sealed class FileInfoExtensionsTests : IDisposable
         var result = file.GetProperFilePathCapitalization();
 
         // Assert
-        result.Should().EndWith(fileName.ToLower());
+        result.Should().EndWith(fileName.ToLowerInvariant());
     }
 
     [Fact]
